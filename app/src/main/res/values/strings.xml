@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Unicode Hex IME</string>
+    <string name="ime_name">Unicode直接入力</string>
+</resources>
